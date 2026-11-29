@@ -26,7 +26,7 @@ node chapter_01_Basics/03_JS_Verify_Setup.js
 | [chapter_08_Loops](chapter_08_Loops/) | `for`, `while`, `do-while`, retry pattern, `break` / `continue` |
 | [chapter_09_Arrays](chapter_09_Arrays/) | Array creation, index access, `at()`, `push` / `pop` / `unshift` / `shift`, `splice`, `slice`, `concat`, search, iteration, sort |
 | [chapter_10_Functions](chapter_10_Functions/) | Function basics, 4 types (return / parameters), template literals, function expressions, arrow functions, default parameters, rest / spread, scope, higher-order functions |
-| [chapter_11_Strings](chapter_11_Strings/) | Quotes, template literals, `length`, `charAt`, search methods, `substring` vs `slice` |
+| [chapter_11_Strings](chapter_11_Strings/) | Quotes, template literals, `length`, `charAt`, search methods, `substring` vs `slice`, trim, string conversion, palindrome |
 
 ### chapter_01_Basics
 
@@ -153,6 +153,10 @@ node chapter_01_Basics/03_JS_Verify_Setup.js
 - `100_String_Properties.js` — `length`, `charAt`, `charCodeAt`
 - `101_Search_String.js` — `includes`, `startsWith`, `endsWith`, `indexOf`, `lastIndexOf`, `search`
 - `102_SubString.js` — `substring` vs `slice` (negative index, swapped args)
+- `103_Transform_String.js` — `trim`, `trimStart`, `trimEnd`
+- `104_String_Conversion.js` — To/from string (`toString`, numeric conversion)
+- `105_String_Methods_Cheatsheet.md` — String methods cheatsheet
+- `Palindrome_String.js` — Palindrome check
 
 ## Running
 
