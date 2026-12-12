@@ -158,6 +158,19 @@ node chapter_01_Basics/03_JS_Verify_Setup.js
 - `105_String_Methods_Cheatsheet.md` — String methods cheatsheet
 - `Palindrome_String.js` — Palindrome check
 
+### chapter_12_Objects
+
+- `106_JS_Objects.js` — Object basics: dot vs bracket access, keys with spaces
+- `107_JS_Copy_Ref.js` — Copy by reference vs primitives
+- `108_Object_Real.js` — Real-world config object: add, check, `delete`
+- `109_IQ.js` — Interview questions: property and dynamic access
+- `110_FnInsideObject.js` — Methods inside objects, `this`
+- `111_Prime.js` — Prime check as object method
+- `112_Object_Destructuring.js` — Object destructuring
+- `113_Spread_Objects.js` — Merge objects with spread `...`
+- `114_ObjectClass.js` — `Object.keys`, `values`, `entries`
+- `115_Iterate_Object.js` — Iterate objects: `for...of` on keys, `for...in`
+
 ## Running
 
 ```bash
