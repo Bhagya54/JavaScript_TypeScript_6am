@@ -27,6 +27,8 @@ node chapter_01_Basics/03_JS_Verify_Setup.js
 | [chapter_09_Arrays](chapter_09_Arrays/) | Array creation, index access, `at()`, `push` / `pop` / `unshift` / `shift`, `splice`, `slice`, `concat`, search, iteration, sort |
 | [chapter_10_Functions](chapter_10_Functions/) | Function basics, 4 types (return / parameters), template literals, function expressions, arrow functions, default parameters, rest / spread, scope, higher-order functions |
 | [chapter_11_Strings](chapter_11_Strings/) | Quotes, template literals, `length`, `charAt`, search methods, `substring` vs `slice`, trim, string conversion, palindrome |
+| [chapter_12_Objects](chapter_12_Objects/) | Objects, copy by reference, methods and `this`, destructuring, spread, `Object.keys` / `values` / `entries`, iteration, `dotenv` |
+| [chapter_13_2D_Array](chapter_13_2D_Array/) | 2D arrays, rows and columns, nested loops, test-result matrix |
 
 ### chapter_01_Basics
 
@@ -170,6 +172,14 @@ node chapter_01_Basics/03_JS_Verify_Setup.js
 - `113_Spread_Objects.js` — Merge objects with spread `...`
 - `114_ObjectClass.js` — `Object.keys`, `values`, `entries`
 - `115_Iterate_Object.js` — Iterate objects: `for...of` on keys, `for...in`
+- `116_Obj_Real.js` — Test config object reading retry count from `.env` with `dotenv` (needs `npm i dotenv`)
+- `116_Obj_Real_Explanation.md` — `parseInt(process.env.RETRY_COUNT || '3', 10)` explained
+
+### chapter_13_2D_Array
+
+- `117_2D_Array.js` — 2D array basics: row/column count, nested `for` loop
+- `118_2D_Array.js` — Print a grid with `process.stdout.write`, `for` vs `for...of`
+- `119_Real_Ex.js` — Count total, passed and failed tests in a result matrix
 
 ## Running
 
