@@ -28,7 +28,8 @@ node chapter_01_Basics/03_JS_Verify_Setup.js
 | [chapter_10_Functions](chapter_10_Functions/) | Function basics, 4 types (return / parameters), template literals, function expressions, arrow functions, default parameters, rest / spread, scope, higher-order functions |
 | [chapter_11_Strings](chapter_11_Strings/) | Quotes, template literals, `length`, `charAt`, search methods, `substring` vs `slice`, trim, string conversion, palindrome |
 | [chapter_12_Objects](chapter_12_Objects/) | Objects, copy by reference, methods and `this`, destructuring, spread, `Object.keys` / `values` / `entries`, iteration, `dotenv` |
-| [chapter_13_2D_Array](chapter_13_2D_Array/) | 2D arrays, rows and columns, nested loops, test-result matrix |
+| [chapter_13_2D_Array](chapter_13_2D_Array/) | 2D arrays, rows and columns, nested loops, test-result matrix, star patterns |
+| [chapter_14_CallBackFn](chapter_14_CallBackFn/) | Callbacks, synchronous vs asynchronous, `setTimeout`, callback hell |
 
 ### chapter_01_Basics
 
@@ -180,6 +181,20 @@ node chapter_01_Basics/03_JS_Verify_Setup.js
 - `117_2D_Array.js` — 2D array basics: row/column count, nested `for` loop
 - `118_2D_Array.js` — Print a grid with `process.stdout.write`, `for` vs `for...of`
 - `119_Real_Ex.js` — Count total, passed and failed tests in a result matrix
+- `120_2D_Array.js` — Row sums with `map` + `reduce`
+- `121_TrianglePattern.js` — Triangle star pattern
+- `122_ReverseTrianglePattern.js` — Reverse triangle star pattern
+- `123_PyramidPattern.js` — Pyramid star pattern
+
+### chapter_14_CallBackFn
+
+- `124_CallBack.js` — Pass a function as callback
+- `125_Playwright.js` — Callbacks in Playwright `test()`
+- `126_Synchronous_CB.js` — Synchronous callback with `forEach`
+- `127_Asynchronous_CB.js` — Asynchronous callback with `setTimeout`
+- `128_Async_CB.js` — Multiple `setTimeout` execution order
+- `129_CallBackHell.js` — Callback hell: login flow
+- `130_CallBackHell.js` — Callback hell: online shopping order flow
 
 ## Running
 
